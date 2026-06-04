@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The latest Eden Bridal wedding gowns — our four newest dresses.">
+  <title>New Arrivals — Eden Bridal</title>
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=8">
+</head>
+<body class="page-inner">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="header-bar">
+      <div class="header-brand">
+        <span class="header-brand-line" aria-hidden="true"></span>
+        <a href="index.html" class="header-logo" aria-label="Eden Bridal home">
+          <img src="images/logo.png" alt="Eden Bridal" class="header-logo-img logo-foil" width="883" height="691">
+        </a>
+        <span class="header-brand-line" aria-hidden="true"></span>
+      </div>
+      <div class="header-tools header-tools--left">
+        <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M2 5.5H20M2 11H20M2 16.5H20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </button>
+        <button class="icon-btn search-btn" id="search-btn" type="button" aria-label="Search gowns">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.75" stroke="currentColor" stroke-width="1.5"/><path d="M13 13L17.5 17.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="header-tools header-tools--right">
+        <button class="icon-btn contact-header-btn" id="contact-header-btn" type="button" aria-label="Contact us">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="3" y="5.5" width="14" height="9" rx="1" stroke="currentColor" stroke-width="1.5"/><path d="M3 7 10 12 17 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="nav-drawer" id="site-nav" aria-label="Primary">
+      <ul class="nav-list">
+        <li><a href="gowns.html">All Wedding Gowns</a></li>
+        <li><a href="new-arrivals.html" aria-current="page">New Arrivals</a></li>
+        <li><a href="book-fitting.html">Book a Fitting</a></li>
+        <li><a href="#contact" id="contact-nav-link">Contact Us</a></li>
+      </ul>
+      <div class="nav-find-us">
+        <p class="nav-find-us-label">Find Us At</p>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=90D+Marsh+Street+Mosselbay" class="nav-find-us-link" target="_blank" rel="noopener noreferrer">
+          <svg class="nav-find-us-icon" width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M10 17s5-4.2 5-9a5 5 0 1 0-10 0c0 4.8 5 9 5 9Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            <circle cx="10" cy="8" r="1.75" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+          <span>90D Marsh str Mosselbay</span>
+        </a>
+      </div>
+    </nav>
+    <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+  </header>
+
+  <div class="search-overlay" id="search-overlay" hidden>
+    <div class="search-backdrop" id="search-backdrop"></div>
+    <div class="search-panel" role="dialog" aria-modal="true" aria-labelledby="search-title">
+      <div class="search-panel-header">
+        <h2 id="search-title">Find a gown</h2>
+        <button class="icon-btn search-close" id="search-close" type="button" aria-label="Close search"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+      </div>
+      <input type="search" class="search-input" id="search-input" placeholder="Search gown by name or number" autocomplete="off" aria-controls="search-results" aria-autocomplete="list">
+      <p class="search-hint">Enter an exact gown name or number</p>
+      <ul class="search-results" id="search-results" role="listbox" aria-label="Search results"></ul>
+      <p class="search-empty" id="search-empty" hidden>No matching gown. Try a gown number or name.</p>
+    </div>
+  </div>
+
+  <div class="contact-overlay" id="contact-overlay" hidden>
+    <div class="contact-backdrop" id="contact-backdrop"></div>
+    <div class="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+      <div class="contact-modal-visual"><img src="images/contact-modal.png" alt="Model in an elegant white wedding gown" width="800" height="1200"></div>
+      <div class="contact-modal-panel">
+        <button class="contact-modal-close" id="contact-close" type="button" aria-label="Close contact form"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+        <div class="contact-modal-content">
+          <p class="contact-modal-eyebrow">Contact Us</p>
+          <h2 id="contact-modal-title" class="contact-modal-title">Your Dream Gown Awaits</h2>
+          <p class="contact-modal-lead">Join our inner circle for stunning gowns and insider access to exclusive sales and promotions.</p>
+          <div class="contact-modal-details">
+            <a href="mailto:karen@escadaphotography.co.za" class="contact-detail-link">
+              <svg class="contact-detail-icon" width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <rect x="3" y="5.5" width="14" height="9" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M3 7 10 12 17 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>karen@escadaphotography.co.za</span>
+            </a>
+            <a href="tel:+27749671511" class="contact-detail-link">
+              <svg class="contact-detail-icon" width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5.5 3.5h2.2l1 3.8-2.3 1.6c1.1 2.2 2.9 4 5.1 5.1l1.6-2.3 3.8 1v2.2c0 .9-.7 1.6-1.6 1.6-7.2 0-13-5.8-13-13 0-.9.7-1.6 1.6-1.6Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              </svg>
+              <span>+27 74 967 1511</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main" class="page-main">
+    <div class="site-content">
+      <section class="section new-arrivals" id="new-arrivals" aria-labelledby="new-arrivals-heading">
+        <div class="container">
+          <header class="section-header section-header--center">
+            <h1 id="new-arrivals-heading">New Arrivals</h1>
+            <p class="section-lead">The latest additions to our collection.</p>
+          </header>
+          <div class="gowns-grid new-arrivals-grid" id="new-arrivals-grid"></div>
+          <p class="page-actions">
+            <a href="gowns.html" class="btn btn-primary">View all wedding gowns</a>
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="index.html" class="logo logo--footer" aria-label="Eden Bridal home">
+        <img src="images/logo.png" alt="Eden Bridal" class="logo-img logo-img--footer logo-foil" width="883" height="691">
+      </a>
+      <p class="footer-tagline">Mosselbay, Western Cape</p>
+      <a href="mailto:justinvdw0604@gmail.com" class="footer-email">justinvdw0604@gmail.com</a>
+      <a href="tel:+27749671511" class="footer-phone">+27 74 967 1511</a>
+    </div>
+    <div class="container footer-bottom"><p>&copy; 2026 Eden Bridal</p></div>
+  </footer>
+
+  <script src="js/gowns-data.js?v=6"></script>
+  <script src="js/site.js"></script>
+  <script src="js/new-arrivals-page.js?v=4"></script>
+</body>
+</html>

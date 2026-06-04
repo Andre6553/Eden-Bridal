@@ -1,0 +1,39 @@
+---
+description: Preserve desktop layout; optimize every change for mobile. Start local preview server after edits.
+globs: "**/*.{html,css,js}"
+alwaysApply: true
+---
+
+# Eden Bridal — desktop-first, mobile-ready
+
+Apply on **every** HTML, CSS, or JS change in this project.
+
+## Desktop (do not break)
+
+- Treat **768px+ / current desktop styles as canonical**. Do not change desktop spacing, grids, typography, or layout unless the user asks.
+- Add or adjust mobile rules **only inside existing `@media (max-width: …)` blocks** or new max-width queries — never replace desktop rules with mobile-first overrides at the root.
+
+## Mobile (required on every change)
+
+When adding or editing UI, verify **320px–640px** (phones):
+
+- **Touch targets**: header icons and buttons ≥ 40×40px; adequate padding on links.
+- **Grids**: gown grids collapse 3 → 2 (≤900px) → 1 (≤640px); no horizontal scroll.
+- **Hero (home)**: full viewport, no page scroll; copy and buttons readable; actions wrap/stack.
+- **Modals**: contact/search fit within viewport; long email/phone wrap (`word-break`, flex, `min-width: 0`).
+- **Typography**: use `clamp()` or smaller max-width values; avoid fixed widths that overflow.
+- **Safe areas**: respect `env(safe-area-inset-*)` on fixed header and page edges where relevant.
+
+## Workflow after code changes
+
+1. If the edit touches layout or new components, add/update **mobile-only** CSS in `css/styles.css` (≤900px and ≤640px sections).
+2. **Start or refresh local preview** from the project root (PowerShell):
+   ```powershell
+   cd "c:\Users\User\Ai Projects\Riaan"; npx --yes serve . -p 3456
+   ```
+3. Tell the user the preview URL (`http://localhost:3456`) and that they should hard-refresh after updates.
+
+## Quick check
+
+- Desktop at ~1200px looks unchanged.
+- iPhone-width (~390px): no clipped headings, no sideways scroll, buttons tappable.

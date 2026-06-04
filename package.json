@@ -1,0 +1,12 @@
+{
+  "name": "eden-bridal",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "nodemailer": "^6.10.1"
+  }
+}

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Three wedding dresses displayed on mannequins in a private bridal salon">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#241f1a"/>
+      <stop offset="0.5" stop-color="#15120f"/>
+      <stop offset="1" stop-color="#09090a"/>
+    </linearGradient>
+    <radialGradient id="spot1" cx="0.2" cy="0.35" r="0.35">
+      <stop offset="0" stop-color="rgba(201,169,98,0.3)"/>
+      <stop offset="1" stop-color="rgba(0,0,0,0)"/>
+    </radialGradient>
+    <radialGradient id="spot2" cx="0.55" cy="0.3" r="0.35">
+      <stop offset="0" stop-color="rgba(201,169,98,0.35)"/>
+      <stop offset="1" stop-color="rgba(0,0,0,0)"/>
+    </radialGradient>
+    <radialGradient id="spot3" cx="0.85" cy="0.35" r="0.35">
+      <stop offset="0" stop-color="rgba(201,169,98,0.3)"/>
+      <stop offset="1" stop-color="rgba(0,0,0,0)"/>
+    </radialGradient>
+    <linearGradient id="dress" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#faf3e6"/>
+      <stop offset="0.55" stop-color="#ecdfca"/>
+      <stop offset="1" stop-color="#b8a384"/>
+    </linearGradient>
+    <linearGradient id="dressDim" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="rgba(250,243,230,0.75)"/>
+      <stop offset="1" stop-color="rgba(160,140,110,0.85)"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="rgba(201,169,98,0.06)"/>
+      <stop offset="1" stop-color="rgba(0,0,0,0)"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="1100" fill="url(#bg)"/>
+  <rect width="900" height="1100" fill="url(#spot1)"/>
+  <rect width="900" height="1100" fill="url(#spot2)"/>
+  <rect width="900" height="1100" fill="url(#spot3)"/>
+
+  <rect x="0" y="980" width="900" height="120" fill="url(#floor)"/>
+  <line x1="0" y1="980" x2="900" y2="980" stroke="rgba(201,169,98,0.15)" stroke-width="0.6"/>
+
+  <g opacity="0.78">
+    <ellipse cx="180" cy="990" rx="105" ry="9" fill="#000" opacity="0.55"/>
+    <rect x="176" y="850" width="8" height="140" fill="#16140f"/>
+    <path d="M 145 300 Q 175 274 180 274 Q 185 274 215 300 L 222 348 L 138 348 Z" fill="#3a342b"/>
+    <rect x="172" y="262" width="16" height="26" rx="2" fill="#3a342b"/>
+    <path d="M 138 348 Q 134 332 148 326 L 212 326 Q 226 332 222 348 L 230 510 Q 230 522 216 528 L 144 528 Q 130 522 130 510 Z" fill="url(#dressDim)"/>
+    <path d="M 138 336 Q 180 322 222 336" stroke="rgba(201,169,98,0.45)" stroke-width="1" fill="none"/>
+    <path d="M 130 528 L 110 720 L 95 980 Q 130 988 180 988 Q 230 988 265 980 L 250 720 L 230 528 Z" fill="url(#dressDim)"/>
+    <line x1="180" y1="528" x2="180" y2="985" stroke="rgba(0,0,0,0.06)" stroke-width="1.5"/>
+    <path d="M 95 980 Q 180 990 265 980" stroke="rgba(255,250,240,0.28)" stroke-width="1" fill="none"/>
+  </g>
+
+  <g>
+    <ellipse cx="460" cy="998" rx="170" ry="12" fill="#000" opacity="0.6"/>
+    <rect x="455" y="830" width="10" height="160" fill="#16140f"/>
+    <path d="M 420 270 Q 454 240 460 240 Q 466 240 500 270 L 508 322 L 412 322 Z" fill="#3a342b"/>
+    <rect x="452" y="226" width="16" height="28" rx="2" fill="#3a342b"/>
+    <path d="M 412 322 Q 408 304 424 298 L 496 298 Q 512 304 508 322 L 518 504 Q 518 520 502 526 L 418 526 Q 402 520 402 504 Z" fill="url(#dress)"/>
+    <path d="M 412 310 Q 432 296 460 312 Q 488 296 508 310" stroke="rgba(201,169,98,0.6)" stroke-width="1.2" fill="none"/>
+    <line x1="402" y1="504" x2="518" y2="504" stroke="rgba(0,0,0,0.18)" stroke-width="0.8"/>
+    <path d="M 402 526 Q 290 660 200 980 Q 280 996 360 996 Q 460 996 560 996 Q 640 996 720 980 Q 630 660 518 526 Z" fill="url(#dress)"/>
+    <line x1="460" y1="526" x2="460" y2="996" stroke="rgba(0,0,0,0.06)" stroke-width="2"/>
+    <path d="M 436 552 Q 360 720 280 970" stroke="rgba(0,0,0,0.06)" stroke-width="1.2" fill="none"/>
+    <path d="M 484 552 Q 560 720 640 970" stroke="rgba(0,0,0,0.06)" stroke-width="1.2" fill="none"/>
+    <path d="M 418 580 Q 320 770 230 976" stroke="rgba(0,0,0,0.04)" stroke-width="0.9" fill="none"/>
+    <path d="M 502 580 Q 600 770 690 976" stroke="rgba(0,0,0,0.04)" stroke-width="0.9" fill="none"/>
+    <path d="M 200 980 Q 460 1010 720 980" stroke="rgba(255,250,240,0.35)" stroke-width="1.4" fill="none"/>
+  </g>
+
+  <g opacity="0.78">
+    <ellipse cx="740" cy="990" rx="115" ry="10" fill="#000" opacity="0.55"/>
+    <rect x="736" y="850" width="8" height="140" fill="#16140f"/>
+    <path d="M 705 300 Q 735 274 740 274 Q 745 274 775 300 L 782 348 L 698 348 Z" fill="#3a342b"/>
+    <rect x="732" y="262" width="16" height="26" rx="2" fill="#3a342b"/>
+    <path d="M 698 348 Q 694 332 708 326 L 772 326 Q 786 332 782 348 L 788 510 Q 788 522 774 528 L 706 528 Q 692 522 692 510 Z" fill="url(#dressDim)"/>
+    <path d="M 698 332 Q 740 318 782 332" stroke="rgba(201,169,98,0.45)" stroke-width="1" fill="none"/>
+    <path d="M 692 528 Q 670 680 620 980 Q 680 988 740 988 Q 800 988 860 980 Q 810 680 788 528 Z" fill="url(#dressDim)"/>
+    <line x1="740" y1="528" x2="740" y2="985" stroke="rgba(0,0,0,0.05)" stroke-width="1.5"/>
+    <path d="M 620 980 Q 740 992 860 980" stroke="rgba(255,250,240,0.26)" stroke-width="1" fill="none"/>
+  </g>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Seraphine A-line wedding dress on mannequin">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#1f1d1b"/>
+      <stop offset="0.6" stop-color="#121214"/>
+      <stop offset="1" stop-color="#09090a"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="0.5" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="rgba(201,169,98,0.25)"/>
+      <stop offset="0.6" stop-color="rgba(201,169,98,0.05)"/>
+      <stop offset="1" stop-color="rgba(0,0,0,0)"/>
+    </radialGradient>
+    <linearGradient id="dress" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#faf3e6"/>
+      <stop offset="0.55" stop-color="#ecdfca"/>
+      <stop offset="1" stop-color="#bca78a"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="1" x2="0" y1="0" y2="0">
+      <stop offset="0" stop-color="rgba(0,0,0,0.35)"/>
+      <stop offset="1" stop-color="rgba(0,0,0,0)"/>
+    </linearGradient>
+    <linearGradient id="highlight" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="rgba(255,250,240,0.18)"/>
+      <stop offset="1" stop-color="rgba(255,250,240,0)"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#spot)"/>
+
+  <ellipse cx="400" cy="948" rx="200" ry="14" fill="#000" opacity="0.55"/>
+  <ellipse cx="400" cy="942" rx="140" ry="9" fill="#1a1612"/>
+  <rect x="394" y="780" width="12" height="160" fill="#16140f"/>
+
+  <path d="M 348 260 Q 388 224 400 224 Q 412 224 452 260 L 462 320 L 338 320 Z" fill="#3a342b"/>
+  <rect x="389" y="208" width="22" height="34" rx="3" fill="#3a342b"/>
+
+  <path d="M 338 320
+           Q 332 296 352 290
+           L 448 290
+           Q 468 296 462 320
+           L 472 500
+           Q 472 522 450 530
+           L 350 530
+           Q 328 522 328 500 Z" fill="url(#dress)"/>
+  <path d="M 338 304 Q 400 282 462 304" stroke="rgba(201,169,98,0.55)" stroke-width="1.4" fill="none"/>
+  <path d="M 372 304 Q 400 326 428 304" fill="rgba(0,0,0,0.1)"/>
+  <line x1="328" y1="500" x2="472" y2="500" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+
+  <path d="M 328 500
+           Q 308 640 230 920
+           Q 300 940 400 940
+           Q 500 940 570 920
+           Q 492 640 472 500 Z" fill="url(#dress)"/>
+
+  <path d="M 472 500 L 570 920 Q 530 935 480 938 L 440 500 Z" fill="url(#shade)" opacity="0.55"/>
+  <path d="M 328 500 L 230 920 Q 270 935 320 938" fill="url(#highlight)"/>
+
+  <line x1="400" y1="500" x2="400" y2="938" stroke="rgba(0,0,0,0.06)" stroke-width="2"/>
+  <line x1="365" y1="520" x2="305" y2="912" stroke="rgba(0,0,0,0.05)" stroke-width="1.2"/>
+  <line x1="435" y1="520" x2="495" y2="912" stroke="rgba(0,0,0,0.05)" stroke-width="1.2"/>
+  <path d="M 230 920 Q 400 942 570 920" stroke="rgba(255,250,240,0.32)" stroke-width="1.4" fill="none"/>
+</svg>
