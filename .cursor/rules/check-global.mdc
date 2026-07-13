@@ -1,0 +1,18 @@
+﻿---
+description: Self-contained project — no parent Ai Projects workspace required
+alwaysApply: true
+---
+
+# Self-contained project
+
+All context for Eden Bridal lives **inside this folder**:
+
+- `AGENTS.md` — AI entry point
+- `PROJECT.md` — full project documentation
+- `NEW-PC-SETUP.md` — new PC migration
+- `.cursor/rules/` — layout, design, developer workflow
+
+Do **not** require `C:\Users\User\Ai Projects\_ABOUT-ME\` or machine-level
+`C:\Users\User\.cursor\rules\` on the current PC.
+
+If those exist (Andre's main laptop), they are optional extra background only.

@@ -1,0 +1,34 @@
+---
+description: Design quality bar for Eden Bridal UI changes
+globs: "**/*.{html,css,js}"
+alwaysApply: false
+---
+
+# Eden Bridal — design craft
+
+Apply when changing layout, typography, colours, or new UI components.
+
+## Brand fit
+
+- **Premium bridal boutique** — editorial, calm, trustworthy; warm neutrals
+- **Fonts:** Cormorant Garamond (headings) + Outfit (UI) — already loaded in HTML
+- **Avoid generic "AI slop"** — purple gradients, Inter defaults, cookie-cutter SaaS cards
+
+## Principles
+
+1. **Hierarchy first** — spacing and type scale before decoration
+2. **Purpose** — every section supports booking a fitting or viewing gowns
+3. **Accessible** — contrast, focus states, semantic HTML, skip link (already on pages)
+4. **Real content** — design around actual copy length, not lorem ipsum
+
+## Responsive (with mobile-desktop-layout rule)
+
+- Desktop ~1200px is the reference; mobile 320–640px must not clip or scroll sideways
+- Use `clamp()` for fluid type; min touch target 40×40px on phones
+- Modals and search panel must fit viewport; long emails wrap (`word-break`, `min-width: 0`)
+
+## After visual changes
+
+1. Bump `css/styles.css?v=N` in HTML if cache is sticky
+2. Start preview: `npx --yes serve . -p 3456` from project root
+3. Confirm desktop unchanged and mobile readable

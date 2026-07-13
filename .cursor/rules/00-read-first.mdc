@@ -1,0 +1,17 @@
+---
+description: Read AGENTS.md and PROJECT.md before any work in Eden Bridal
+alwaysApply: true
+---
+
+# Eden Bridal — start here
+
+This folder is a **standalone Cursor project**. Do not depend on a parent `Ai Projects`
+workspace or `_ABOUT-ME/` on the machine.
+
+Before editing anything:
+
+1. Read **`AGENTS.md`** (AI index)
+2. Read **`PROJECT.md`** (full technical + client context)
+3. Follow the other rules in **`.cursor/rules/`**
+
+All file edits stay inside this `Riaan` folder unless Andre explicitly asks otherwise.

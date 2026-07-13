@@ -27,9 +27,9 @@ When adding or editing UI, verify **320px–640px** (phones):
 ## Workflow after code changes
 
 1. If the edit touches layout or new components, add/update **mobile-only** CSS in `css/styles.css` (≤900px and ≤640px sections).
-2. **Start or refresh local preview** from the project root (PowerShell):
+2. **Start or refresh local preview** from the project root:
    ```powershell
-   cd "c:\Users\User\Ai Projects\Riaan"; npx --yes serve . -p 3456
+   npx --yes serve . -p 3456
    ```
 3. Tell the user the preview URL (`http://localhost:3456`) and that they should hard-refresh after updates.
 

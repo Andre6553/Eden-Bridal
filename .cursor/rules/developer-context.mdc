@@ -1,0 +1,35 @@
+---
+description: Who builds this site and how Andre expects AI to work on client projects
+alwaysApply: true
+---
+
+# Developer context — Andre van der Westhuizen
+
+## Who is building this
+
+- **Andre van der Westhuizen** — Mossel Bay, South Africa (UTC+2)
+- Main business: **Arline Photography** (wedding photo/video, ~18 years)
+- This site: **client work** for Eden Bridal boutique — also a portfolio piece for
+  local web design services
+- Trade background: qualified electrician; also builds web apps and IoT on the side
+
+## How Andre works with AI
+
+- **Edit canonical files directly** — never ask him to copy/paste into the IDE
+- **Run terminal commands yourself** — preview server, npm, git, vercel when needed
+- **One focused question at a time** for open-ended planning
+- **Never print secrets** — keys in `js/email-config.js` and `.env.local` stay out of chat
+- **Only git commit when Andre asks** — client project; no surprise deploys
+
+## Python (if ever needed here)
+
+This project is Node/static HTML. If a one-off script is added:
+
+- Prefer newest installed Python via `py` launcher on Andre's machines
+- On a fresh PC, use whatever Python is installed or Node-only tooling
+
+## This project does NOT need
+
+- Andre's full `Ai Projects` monorepo
+- `_ABOUT-ME/` memory files (context is in `PROJECT.md` + `AGENTS.md`)
+- NUC / homelab / SSH (not used for Eden Bridal)

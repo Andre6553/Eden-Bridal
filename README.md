@@ -2,6 +2,9 @@
 
 Wedding dress boutique website — Mossel Bay. Static site with gown gallery, new arrivals, and booking enquiry forms.
 
+**Moving to a new PC?** Read **`NEW-PC-SETUP.md`**.  
+**AI / Cursor:** Read **`AGENTS.md`** first, then **`PROJECT.md`**.
+
 ## Pages
 
 - Home (`index.html`)
